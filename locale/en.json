@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Effort cycle",
+    "description": "One button in the composer toolbar: each click moves to the model's next thinking level and wraps around, cycling through every level it declares.",
+    "detail": "docs/DETAIL.md"
+  }
+}
