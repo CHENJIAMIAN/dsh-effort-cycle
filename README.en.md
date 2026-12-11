@@ -80,7 +80,7 @@ Styles use only DSH theme tokens (`--dsw-alias-*`) and follow light/dark themes.
 
 ## Compatibility
 
-Declares `engines.dsh: >=0.2.2-rc.5 <0.3.0`.
+Declares `engines.dsh: >=0.2.2-rc.5 <0.4.0`.
 
 ### Verification status (stated honestly)
 

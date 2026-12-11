@@ -80,7 +80,7 @@ plugin_manager install_bundle --target D:\GithubRepository\dsh-effort-cycle
 
 ## 兼容性
 
-`engines.dsh` 声明为 `>=0.2.2-rc.5 <0.3.0`。
+`engines.dsh` 声明为 `>=0.2.2-rc.5 <0.4.0`。
 
 ### 验证状态（如实说明）
 
